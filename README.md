@@ -4,9 +4,6 @@
 
 Perfect for students and job seekers practicing technical & behavioral interviews!
 
-![demo](https://via.placeholder.com/800x400?text=AI+Mock+Interviewer+Demo)  
-*(Add a screenshot of the UI with questions sliding in)*
-
 ### Features
 - Resume parsing (PDF & TXT) using **PyPDFLoader**  
 - Role-aware question generation with **facebook/opt-350m** + **LangChain**  
